@@ -1,0 +1,22 @@
+{
+  "_about": "FINDLE tournament configuration (no start date, no drawn words: the 45 days are drawn when an admin presses Start). Loaded and checked by scripts/setup_tournament.py.",
+  "name": "FINDLE Daily Challenge",
+  "duration_days": 45,
+  "timezone": "Asia/Kolkata",
+  "new_puzzle_at": "00:00 IST (midnight)",
+  "puzzles_per_day": ["main", "bonus"],
+  "max_guesses": 6,
+  "answer_length_min": 4,
+  "answer_length_max": 7,
+  "main_points": [100, 80, 65, 50, 35, 25],
+  "bonus_points": [30, 25, 20, 15, 10, 5],
+  "hints_per_puzzle": 1,
+  "hint_penalty": 5,
+  "bonus_unlocks": "after the main puzzle is solved or all 6 guesses are used",
+  "word_selection": "random from one mixed pool when the tournament starts; main and bonus differ each day; CREDIT, LIQUID, RETAIL, YIELD, FUTURE may appear twice",
+  "hint_answer_masking": true,
+  "word_bank_file": "FINDLE_word_bank.csv",
+  "word_bank_entries": 90,
+  "word_bank_unique_words": 85,
+  "start_date": null
+}

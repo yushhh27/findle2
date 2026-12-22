@@ -1,0 +1,17 @@
+# Keeps secrets and bulky local files out of the backend image (build context = project root).
+**/.env
+**/.env.*
+!.env.example
+memory/test_credentials.md
+**/node_modules
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+**/dist
+.git
+.emergent
+.screenshots
+exports
+backups
+frontend/test-results
+tests/test-results

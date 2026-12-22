@@ -1,0 +1,225 @@
+{
+  "theme": "light",
+  "archetype": "THE PERFORMANCE PRO / SWISS FINTECH",
+  "colors": {
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#F5F7FA",
+        "on_bg": "#202B38",
+        "on_bg_muted": "#64748B",
+        "roles": {
+          "link": "#123B63",
+          "error": "#DC2626",
+          "success": "#16A34A",
+          "warning": "#D97706"
+        }
+      },
+      {
+        "name": "card",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#202B38",
+        "on_bg_muted": "#64748B",
+        "roles": {
+          "link": "#123B63",
+          "error": "#DC2626",
+          "success": "#16A34A",
+          "warning": "#D97706"
+        }
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#202B38",
+        "on_bg_muted": "#64748B",
+        "roles": {
+          "border": "#E2E8F0"
+        }
+      },
+      {
+        "name": "header",
+        "kind": "glass",
+        "contrast_against": "#FFFFFF",
+        "guarantee": "backdrop-blur-md bg-white/90 border-b border-[#E2E8F0]",
+        "on_bg": "#123B63",
+        "on_bg_muted": "#64748B"
+      },
+      {
+        "name": "corporate_hero_section",
+        "kind": "solid",
+        "bg": "#123B63",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#CBD5E1",
+        "roles": {
+          "accent_badge": "#F28C28"
+        }
+      },
+      {
+        "name": "wordle_tile_correct",
+        "kind": "solid",
+        "bg": "#16A34A",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#DCFCE7"
+      },
+      {
+        "name": "wordle_tile_present",
+        "kind": "solid",
+        "bg": "#F28C28",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#FFEDD5"
+      },
+      {
+        "name": "wordle_tile_absent",
+        "kind": "solid",
+        "bg": "#475569",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#E2E8F0"
+      },
+      {
+        "name": "wordle_tile_empty",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#202B38",
+        "on_bg_muted": "#94A3B8"
+      },
+      {
+        "name": "keyboard_key",
+        "kind": "solid",
+        "bg": "#E2E8F0",
+        "on_bg": "#202B38",
+        "on_bg_muted": "#64748B"
+      },
+      {
+        "name": "accent_badge_pill",
+        "kind": "solid",
+        "bg": "#F28C28",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#FFF7ED"
+      },
+      {
+        "name": "blue_badge_pill",
+        "kind": "solid",
+        "bg": "#123B63",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#E2E8F0"
+      },
+      {
+        "name": "admin_sidebar",
+        "kind": "solid",
+        "bg": "#0D2842",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#94A3B8"
+      }
+    ],
+    "primary": "#123B63",
+    "on_primary": "#FFFFFF",
+    "accent": "#F28C28",
+    "on_accent": "#FFFFFF",
+    "background": "#F5F7FA",
+    "card_background": "#FFFFFF",
+    "primary_text": "#202B38",
+    "secondary_text": "#64748B",
+    "borders": "#E2E8F0"
+  },
+  "typography": {
+    "font_heading": "'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', sans-serif",
+    "font_sans": "'DM Sans Variable', 'DM Sans', sans-serif",
+    "font_mono": "'JetBrains Mono Variable', monospace",
+    "scale_px": {
+      "display": 52,
+      "h1": 40,
+      "h2": 28,
+      "h3": 22,
+      "h4": 18,
+      "body": 16,
+      "caption": 14
+    }
+  },
+  "entry_surfaces": {
+    "/": "editorial split hero — FINXPLORE 2027 logo + tournament CTA on crisp card left, interactive 5-letter preview grid and live prize pool stats on subtle elevated card right",
+    "/login": "corporate split auth — positioning banner with FINXPLORE 2027 logo and tournament rules on left, clean credentials form on right",
+    "/register": "corporate split auth — competition highlights on left, multi-field student registration form with college/roll number on right"
+  },
+  "image_urls": {
+    "logos": [
+      {
+        "url": "https://customer-assets-agu9un31.emergentagent.net/job_41e975ad-f12e-4923-8d44-eb42171aa7b0/artifacts/0aa883a8ee55465c_WhatsApp%20Image%202026-12-17%20at%208.46.09%20PM.jpeg",
+        "category": "brand_full_logo",
+        "description": "Full FINXPLORE 2027 Logo (square JPEG on white bg). Use on Landing hero, login panel, registration header, competition certification header."
+      },
+      {
+        "url": "https://customer-assets-agu9un31.emergentagent.net/job_41e975ad-f12e-4923-8d44-eb42171aa7b0/artifacts/ec1f9ff8aea42408_WhatsApp%20Image%202026-12-17%20at%208.46.10%20PM.jpeg",
+        "category": "brand_icon_logo",
+        "description": "Icon-only Logo (square JPEG on white bg). Use in Navbar header, mobile drawer, table rows, and favicon-style brand badges."
+      }
+    ]
+  },
+  "layouts_and_grids": {
+    "header_nav": {
+      "style": "Sticky z-40 bg-white/90 backdrop-blur-md border-b border-[#E2E8F0] px-4 md:px-8 py-3.5 flex items-center justify-between",
+      "elements": "Brand mark with icon logo + 'FINDLE by FINXplore', nav links (Dashboard, Daily Puzzle, Bonus Puzzle, Leaderboard, Badges, Admin if staff), right profile quick-stat pill (Streak & Points) and User Avatar dropdown."
+    },
+    "gameplay_grid": {
+      "wordle_grid": "Centered responsive column max-w-md mx-auto my-6 gap-2",
+      "tile_dimensions": "48px to 64px square per letter depending on word length (4-7 letters), rounded-lg border-2 font-mono font-bold text-xl md:text-2xl flex items-center justify-center transition-all duration-300",
+      "onscreen_keyboard": "3 rows, max-w-lg mx-auto gap-1.5 p-2 bg-[#F1F5F9] rounded-xl border border-[#E2E8F0] select-none",
+      "hint_button": "Pill-shaped action button with -5 Pts warning badge in #F28C28 with confirmation modal or direct deduct"
+    },
+    "leaderboard_layout": {
+      "podium": "Top-3 visual podium with 1st place in center (Gold glow #F28C28 border), 2nd on left (#94A3B8), 3rd on right (#B45309)",
+      "table": "Paginated 10/page with persistent search, category tabs (Overall, Daily, Weekly), highlighted personal ranking row with accent border"
+    },
+    "admin_dashboard_layout": {
+      "structure": "Sidebar + Main content layout. Sidebar in deep navy (#0D2842), clean metrics cards, tabs for Overview, Tournament State, Word Bank / Daily Puzzles, Bulk Import, Participants, Announcements, Audit Logs."
+    }
+  },
+  "motion": {
+    "flip_animation": "Wordle row submission flip with 100ms stagger per tile using CSS transform rotateX or motion/react",
+    "bounce_animation": "Tile entry pop scale(1.1) to scale(1.0) on keypress",
+    "celebration": "Confetti / scale pulse upon successful solve and reveal panel slide-up",
+    "shake_animation": "Invalid word shake (translateX oscillation for 300ms)",
+    "modal_transitions": "Subtle opacity and y-axis slide for definition & fact reveal modal"
+  },
+  "accessibility": {
+    "contrast": "All text tokens meet WCAG AA 4.5:1. Primary text #202B38 on #F5F7FA is 11.2:1. #FFFFFF on #123B63 is 10.4:1. #FFFFFF on #F28C28 is 4.8:1.",
+    "keyboard_support": "Full physical keyboard events (A-Z, Enter, Backspace) bound along with on-screen keyboard.",
+    "aria_roles": "Grid marked with role='grid' and aria-live='polite' for game announcements.",
+    "data_testids": "Strict data-testid attributes on all key interactive elements."
+  },
+  "component_structure": {
+    "routes": [
+      { "path": "/", "name": "LandingPage", "file": "frontend/src/pages/Landing.tsx" },
+      { "path": "/login", "name": "LoginPage", "file": "frontend/src/pages/Login.tsx" },
+      { "path": "/register", "name": "RegisterPage", "file": "frontend/src/pages/Register.tsx" },
+      { "path": "/dashboard", "name": "PlayerDashboard", "file": "frontend/src/pages/Dashboard.tsx" },
+      { "path": "/play", "name": "MainGamePage", "file": "frontend/src/pages/Play.tsx" },
+      { "path": "/bonus", "name": "BonusGamePage", "file": "frontend/src/pages/BonusPlay.tsx" },
+      { "path": "/leaderboard", "name": "LeaderboardPage", "file": "frontend/src/pages/Leaderboard.tsx" },
+      { "path": "/profile", "name": "ProfilePage", "file": "frontend/src/pages/Profile.tsx" },
+      { "path": "/admin", "name": "AdminDashboardPage", "file": "frontend/src/pages/Admin.tsx" }
+    ],
+    "reusable_components": [
+      "frontend/src/components/game/WordleGrid.tsx",
+      "frontend/src/components/game/VirtualKeyboard.tsx",
+      "frontend/src/components/game/RevealPanel.tsx",
+      "frontend/src/components/game/HintModal.tsx",
+      "frontend/src/components/dashboard/StatCard.tsx",
+      "frontend/src/components/dashboard/AchievementBadge.tsx",
+      "frontend/src/components/leaderboard/PodiumCard.tsx",
+      "frontend/src/components/navigation/Navbar.tsx",
+      "frontend/src/components/admin/TournamentControls.tsx",
+      "frontend/src/components/admin/BulkWordImporter.tsx"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Retain the clean corporate fintech aesthetic with #123B63 navy blue and #F28C28 vibrant accent orange.",
+    "Use the provided FINXPLORE 2027 logos (full logo on landing/auth/certificates, icon logo on navbar/avatars/table badges). Keep their natural aspect ratio.",
+    "Implement full daily tournament mechanics: Day X of tournament, 1 Main finance word (4-7 letters) + 1 Bonus word daily, 6 attempts, hint deduction (-5 points), streak tracking, and knowledge reveal modal with finance definition, real-world example, and fun fact.",
+    "Provide seed data with multiple days of finance puzzles (e.g. ASSET, EQUITY, HEDGE, LIQUID, ARBITRAGE, BULLION, CAPITAL, DIVIDEND), sample participants, and leaderboard entries.",
+    "Admin panel must include tournament lifecycle management, word bank publisher, CSV/JSON bulk import, user management with suspend/reactivate, broadcast announcements, and audit logging.",
+    "Include data-testid on all interactive buttons, inputs, tiles, keyboard keys, and metric displays."
+  ]
+}

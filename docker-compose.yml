@@ -1,0 +1,28 @@
+# Deploy FINDLE anywhere with Docker (full guide: DEPLOY.md, Option A):
+#   cp .env.example backend/.env    # then fill in the values
+#   docker compose up -d --build
+# Then open http://YOUR-SERVER:8080  (put an HTTPS proxy such as Caddy in front for production).
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    volumes: [mongo-data:/data/db]
+
+  backend:
+    build:
+      context: .                      # project root: the image carries the full source for Admin > Downloads
+      dockerfile: backend/Dockerfile
+    restart: unless-stopped
+    env_file: ./backend/.env          # read at run time; never copied into the image
+    environment:
+      MONGO_URL: mongodb://mongo:27017
+    depends_on: [mongo]
+
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    ports: ["8080:80"]
+    depends_on: [backend]
+
+volumes:
+  mongo-data:
